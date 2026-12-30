@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" role="img" aria-labelledby="title description">
+  <title id="title">Vishwas Collection Gift Gallery</title>
+  <desc id="description">A gift box logo for Vishwas Collection, Gifts, Surprises and Celebrations.</desc>
+  <defs>
+    <linearGradient id="mark" x1="22" y1="18" x2="280" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7566e8"/>
+      <stop offset="1" stop-color="#322650"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="92" y1="91" x2="220" y2="235" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe5a0"/>
+      <stop offset="1" stop-color="#e9ae50"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="310" height="310" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#322650" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="24" y="20" width="272" height="272" rx="72" fill="url(#mark)"/>
+  </g>
+  <path d="M78 139h164v104H78z" fill="#fff9ed"/>
+  <path d="M68 119h184v34H68z" fill="url(#gold)"/>
+  <path d="M143 119h34v124h-34z" fill="#6253cf"/>
+  <path d="M160 119c-26-11-48-31-39-47 11-16 36-5 39 27 3-32 28-43 39-27 9 16-13 36-39 47Z" fill="url(#gold)" stroke="#fff0c4" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="160" cy="119" r="9" fill="#fff3ce"/>
+  <path d="m251 69 5 12 12 5-12 5-5 12-5-12-12-5 12-5 5-12Z" fill="#ffe5a0"/>
+  <path d="m73 80 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#d9d2ff"/>
+  <path d="M99 153v72m122-72v72" stroke="#f1e6d3" stroke-width="3"/>
+  <text x="360" y="127" fill="#302548" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="1">Vishwas</text>
+  <text x="365" y="190" fill="#5b4acb" font-family="'Segoe UI', Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="12">COLLECTION</text>
+  <path d="M365 218h640" stroke="#e8d9b8" stroke-width="3"/>
+  <text x="365" y="263" fill="#75647d" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3">GIFT GALLERY  ·  SURPRISES  ·  CELEBRATIONS</text>
+</svg>

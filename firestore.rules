@@ -1,0 +1,91 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function member(shopId) {
+      return signedIn()
+        && exists(/databases/$(database)/documents/shops/$(shopId)/members/$(request.auth.uid));
+    }
+    function owner(shopId) {
+      return member(shopId)
+        && get(/databases/$(database)/documents/shops/$(shopId)/members/$(request.auth.uid)).data.role == 'owner';
+    }
+    function validInviteIdentity(data) {
+      return (('email' in data) && data.email is string && data.email.size() > 0 && !('phone' in data))
+        || (('phone' in data) && data.phone is string && data.phone.matches('^\\+[1-9][0-9]{7,14}$') && !('email' in data));
+    }
+    function inviteMatchesUser(data) {
+      return signedIn() && (
+        (('email' in data) && request.auth.token.email != null && request.auth.token.email_verified == true
+          && data.email == request.auth.token.email.lower())
+        || (('phone' in data) && request.auth.token.phone_number != null
+          && data.phone == request.auth.token.phone_number)
+      );
+    }
+
+    match /shops/{shopId} {
+      allow create: if signedIn()
+        && request.resource.data.ownerUid == request.auth.uid
+        && request.resource.data.keys().hasOnly(['ownerUid', 'name', 'createdAt']);
+      allow read: if member(shopId);
+      allow update: if (owner(shopId)
+          || (signedIn()
+            && resource.data.ownerUid == request.auth.uid
+            && !exists(/databases/$(database)/documents/shops/$(shopId)/members/$(request.auth.uid))))
+        && request.resource.data.ownerUid == resource.data.ownerUid
+        && request.resource.data.keys().hasOnly(['ownerUid', 'name', 'createdAt']);
+      allow delete: if false;
+    }
+
+    match /shops/{shopId}/members/{userId} {
+      allow read: if signedIn() && (request.auth.uid == userId || owner(shopId));
+      allow create: if signedIn() && request.auth.uid == userId && (
+        (request.resource.data.role == 'owner'
+          && get(/databases/$(database)/documents/shops/$(shopId)).data.ownerUid == request.auth.uid)
+        || (request.resource.data.role == 'staff'
+          && request.resource.data.inviteCode is string
+          && exists(/databases/$(database)/documents/invites/$(request.resource.data.inviteCode))
+          && get(/databases/$(database)/documents/invites/$(request.resource.data.inviteCode)).data.shopId == shopId
+          && get(/databases/$(database)/documents/invites/$(request.resource.data.inviteCode)).data.role == 'staff'
+          && get(/databases/$(database)/documents/invites/$(request.resource.data.inviteCode)).data.expiresAt > request.time
+          && inviteMatchesUser(get(/databases/$(database)/documents/invites/$(request.resource.data.inviteCode)).data))
+        )
+      );
+      allow update: if owner(shopId) && userId != request.auth.uid
+        && request.resource.data.uid == resource.data.uid
+        && request.resource.data.role == resource.data.role;
+      allow delete: if owner(shopId) && userId != request.auth.uid;
+    }
+
+    match /shops/{shopId}/state/{documentId} {
+      allow read, write: if member(shopId);
+    }
+    match /shops/{shopId}/records/{bucket}/items/{itemId} {
+      allow read, write: if member(shopId);
+    }
+
+    match /userShops/{userId} {
+      allow read: if signedIn() && request.auth.uid == userId;
+      allow create, update: if signedIn() && request.auth.uid == userId
+        && request.resource.data.keys().hasOnly(['shopId'])
+        && existsAfter(/databases/$(database)/documents/shops/$(request.resource.data.shopId)/members/$(userId));
+      allow delete: if false;
+    }
+
+    match /invites/{code} {
+      allow get: if inviteMatchesUser(resource.data) && resource.data.expiresAt > request.time;
+      allow list: if false;
+      allow create: if signedIn()
+        && owner(request.resource.data.shopId)
+        && request.resource.data.createdBy == request.auth.uid
+        && request.resource.data.role == 'staff'
+        && request.resource.data.expiresAt > request.time
+        && request.resource.data.expiresAt < request.time + duration.value(8, 'd')
+        && validInviteIdentity(request.resource.data)
+        && request.resource.data.keys().hasOnly(['shopId', 'role', 'createdBy', 'createdAt', 'expiresAt', 'email', 'phone']);
+      allow update, delete: if owner(resource.data.shopId);
+    }
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Vishwas Retail Workspace</string>
+    <string name="title_activity_main">Vishwas Retail Workspace</string>
+    <string name="package_name">com.vishwasretail.workspace</string>
+    <string name="custom_url_scheme">com.vishwasretail.workspace</string>
+</resources>

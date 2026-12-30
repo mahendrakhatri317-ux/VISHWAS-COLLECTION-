@@ -1,0 +1,426 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vishwas Collection | Gifts & Celebrations</title><style>
+:root{color-scheme:light;--bg:#f5f7fb;--card:#fff;--ink:#182336;--muted:#738098;--line:#e5eaf2;--brand:#5146e5;--brand-dark:#4035ce;--brand-soft:#efefff;--teal:#13a58b;--on:#fff;--sidebar:#151c32;--sidebar-muted:#9ba6c1;--shadow:0 8px 24px rgba(27,39,71,.06)}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.55 "Aptos","Segoe UI Variable","Segoe UI",ui-sans-serif,system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit}
+button{cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid rgba(81,70,229,.2);outline-offset:1px}
+.app-shell{min-height:100vh}
+.sidebar{position:fixed;inset:0 auto 0 0;width:252px;padding:25px 16px 18px;background:var(--sidebar);color:#fff;display:flex;flex-direction:column;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;padding:0 10px 30px}
+.sidebar:before{content:"";display:block;flex:0 0 100px;margin:0 0 12px;border-radius:6px;background:#fff url('/vishwas-collection-gift-logo.svg') center/contain no-repeat}
+@media(min-width:701px){.sidebar .brand{display:none}}
+.brand-mark{position:relative;display:grid;flex:0 0 40px;place-items:center;width:40px;height:40px;border:1px solid #ffffff30;border-radius:13px;background:#fff url('/vishwas-collection-gift-logo.svg') center/contain no-repeat;box-shadow:0 5px 14px #5146e533;transition:transform .22s,box-shadow .22s}
+.brand-mark:hover{transform:translateY(-1px) rotate(-3deg);box-shadow:0 8px 17px #5146e54a}
+.brand-mark svg{display:none}
+.brand-copy{min-width:0}
+.brand-copy strong{display:-webkit-box;overflow:hidden;color:#f7f8ff;font-size:14px;line-height:1.3;letter-spacing:.005em;text-overflow:ellipsis;line-clamp:2;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
+.brand-copy small{display:block;margin-top:4px;color:#a7b1ca;font-size:8px;font-weight:700;letter-spacing:.16em}
+.menu-toggle,.mobile-lang{display:none}
+.nav-caption{padding:0 12px 10px;color:#7f8ba8;font-size:10px;font-weight:700;letter-spacing:.16em}
+nav{display:grid;gap:5px}
+nav button{display:flex;align-items:center;gap:13px;width:100%;padding:11px 13px;border:0;border-radius:9px;background:transparent;color:#b7c0d5;text-align:left;font-size:13px;font-weight:550}
+nav button:hover{background:#ffffff12;color:#fff}
+nav .on{background:linear-gradient(100deg,#5146e5,#645bed);color:#fff;box-shadow:0 7px 18px #5146e544}
+.nav-icon{width:20px;text-align:center;font-size:16px;line-height:1}
+.sidebar-footer{margin-top:auto;padding:13px 12px;border:1px solid #ffffff18;border-radius:10px;color:#dce2f2;font-size:11px}
+.sidebar-footer small{display:block;padding:3px 0 0 15px;color:#8995b1;font-size:10px}
+.live-dot{display:inline-block;width:7px;height:7px;margin-right:7px;border-radius:50%;background:#3bd1a7;box-shadow:0 0 0 3px #3bd1a722}
+.main-area{min-height:100vh;margin-left:252px}
+.topbar{min-height:76px;padding:13px 36px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.topbar-left{min-width:0}.crumb{color:#99a3b6;font-size:9px;font-weight:750;letter-spacing:.15em}.shop-name{display:block;overflow:hidden;margin-top:2px;color:#27344a;font-size:14px;font-weight:650;text-overflow:ellipsis;white-space:nowrap}
+.topbar-actions{display:flex;align-items:center;gap:12px}
+.today-pill{padding:7px 11px;border:1px solid var(--line);border-radius:8px;background:#fafbfe;color:#69758c;font-size:11px;white-space:nowrap}
+#lang{padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:#47536a;font-size:12px;font-weight:650}
+main{max-width:1500px;margin:auto;padding:31px 36px 48px}
+.page-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:23px}
+.page-heading h1{margin:3px 0 3px;font-size:26px;line-height:1.25;letter-spacing:-.035em}
+.page-heading p{margin:0;color:var(--muted);font-size:12px}
+.eyebrow{color:var(--brand);font-size:9px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.page-date{padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--muted);font-size:10px;white-space:nowrap}
+.page-date strong{display:block;margin-top:1px;color:#39465d;font-size:12px}
+.welcome-banner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;margin:0 0 19px;padding:22px 25px;border-radius:13px;background:linear-gradient(112deg,#262d52 0%,#393b83 58%,#574fe0 100%);color:#fff;box-shadow:0 10px 24px #353d7924}
+.welcome-banner:after{position:absolute;top:-100px;right:45px;width:235px;height:235px;border:1px solid #ffffff17;border-radius:50%;content:"";box-shadow:0 0 0 30px #ffffff09,0 0 0 60px #ffffff06}
+.welcome-banner .eyebrow{color:#b6b4ff}.welcome-banner h2{margin:5px 0 4px;font-size:19px;letter-spacing:-.02em}.welcome-banner p{margin:0;color:#d5d8ee;font-size:11px}
+.welcome-actions{z-index:1;display:flex;gap:8px;flex-wrap:wrap}
+.welcome-actions button{padding:9px 12px;border:1px solid #ffffff4a;border-radius:8px;background:#ffffff14;color:#fff;font-size:11px;font-weight:650}
+.welcome-actions button:first-child{border-color:#fff;background:#fff;color:#37368e}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:13px;margin:13px 0 24px}
+.dashboard-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.c{position:relative;overflow:hidden;padding:16px 17px;border:1px solid var(--line);border-radius:11px;background:var(--card);box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.c:hover{transform:translateY(-2px);border-color:#d9dcf8;box-shadow:0 12px 28px rgba(27,39,71,.09)}
+.metric-card{min-height:103px}.metric-label{display:block;padding-right:10px;color:#78849a;font-size:10px;font-weight:600}.c b{display:block;margin-top:9px;color:#23314a;font-size:21px;line-height:1.2;letter-spacing:-.025em}
+.metric-card:after{position:absolute;right:13px;top:15px;width:8px;height:8px;border-radius:50%;background:#dcdafe;content:""}
+input,select{min-width:0;padding:9px 11px;border:1px solid #dfe4ed;border-radius:8px;background:#fff;color:var(--ink)}
+input::placeholder{color:#a1aabc}
+button{min-width:0;padding:8px 12px;border:1px solid #e0e5ef;border-radius:8px;background:#fff;color:#45516a;font-size:12px;font-weight:600}
+button:hover{border-color:#c4c9f8;background:#f8f8ff;color:var(--brand)}
+button:disabled{opacity:.55;cursor:not-allowed}
+button.p{border-color:var(--brand);background:var(--brand);color:var(--on);box-shadow:0 4px 9px #5146e52b}
+button.p:hover{border-color:var(--brand-dark);background:var(--brand-dark);color:#fff}
+label{display:grid;gap:5px;color:#657188;font-size:11px;font-weight:600}
+.t{overflow-x:auto;margin:10px 0 22px;border:1px solid var(--line);border-radius:10px;background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse}
+th{padding:11px 13px;background:#f8f9fc;color:#768197;font-size:10px;font-weight:700;letter-spacing:.04em;text-align:left;white-space:nowrap}
+td{padding:10px 13px;border-top:1px solid #edf0f5;color:#3e4b62;font-size:11px;text-align:left;vertical-align:middle}
+td button{margin:1px 3px 1px 0;padding:6px 9px;font-size:10px}
+h3{margin:25px 0 9px;color:#29364c;font-size:14px;letter-spacing:-.01em}
+.page-body>.g:first-child{margin-top:0}
+.page-body>input[placeholder]{max-width:440px;width:100%;margin:0 0 11px}
+.barcode-entry{display:flex;align-items:center;gap:8px;max-width:620px;margin:0 0 11px}
+.barcode-entry input{flex:1}
+.barcode-input-row{display:flex;align-items:center;gap:8px}
+.barcode-input-row input{flex:1}
+.barcode-input-row button{white-space:nowrap}
+.scanner-dialog{width:min(540px,95vw)}
+.scanner-dialog video{display:block;width:100%;max-height:55vh;margin:12px 0;border-radius:12px;background:#151c32;object-fit:cover}
+.scanner-dialog #scannerStatus{min-height:1.6em}
+.page-body>label{max-width:360px;margin:15px 0}
+dialog{width:min(600px,95vw);max-height:90vh;overflow:auto;padding:24px;border:1px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);box-shadow:0 24px 80px #17213b35}
+dialog::backdrop{background:#121a2c88;backdrop-filter:blur(3px)}
+dialog h3{margin:0 0 17px;font-size:18px}
+dialog .g{grid-template-columns:repeat(auto-fit,minmax(190px,1fr));margin-bottom:18px}
+dialog>button{margin-right:6px}
+#print{display:none}.invoice-logo{display:block;width:min(100%,440px);height:auto;margin:0 auto 16px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:1050px){.sidebar{width:220px}.main-area{margin-left:220px}main{padding:26px 24px 40px}.topbar{padding:12px 24px}.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.sidebar{position:sticky;top:0;inset:auto;width:100%;height:auto;padding:10px 14px;background:#151c32;z-index:10}.sidebar:before{display:none}.brand{display:flex;gap:10px;padding:0}.brand-mark{flex-basis:39px;width:39px;height:39px;border-radius:12px}.brand-copy{flex:1;min-width:0}.brand-copy strong{display:-webkit-box;overflow:hidden;color:#fff;font-size:14px;line-height:1.25;letter-spacing:0;text-overflow:ellipsis;line-clamp:2;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}.brand-copy small{margin-top:3px;font-size:8px;letter-spacing:.13em}.nav-caption,.sidebar-footer{display:none}.menu-toggle{display:flex;flex:0 0 40px;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:40px;height:40px;padding:0;border:1px solid #ffffff30;border-radius:11px;background:#ffffff12;color:#fff}.menu-toggle:hover{border-color:#ffffff66;background:#ffffff20;color:#fff}.menu-toggle span{display:block;width:17px;height:2px;border-radius:3px;background:currentColor;transition:transform .18s,opacity .18s}.menu-toggle[aria-expanded=true] span:first-child{transform:translateY(7px) rotate(45deg)}.menu-toggle[aria-expanded=true] span:nth-child(2){opacity:0}.menu-toggle[aria-expanded=true] span:last-child{transform:translateY(-7px) rotate(-45deg)}.mobile-lang{display:block;flex:0 0 auto;padding:7px 8px;border:1px solid #ffffff30;border-radius:8px;background:transparent;color:#fff;font-size:10px}.mobile-lang:hover{border-color:#ffffff66;background:#ffffff12;color:#fff}.desktop-lang{display:none}nav{position:absolute;top:100%;right:0;left:0;display:none;gap:4px;padding:10px 14px 13px;background:#151c32;box-shadow:0 15px 20px #0d142833} .sidebar.menu-open nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}nav button{gap:10px;padding:11px 12px;font-size:12px}.nav-icon{font-size:15px}.main-area{margin-left:0;min-height:calc(100vh - 60px)}.topbar{display:none}main{padding:22px 15px 35px}.page-heading{align-items:flex-start;margin-bottom:17px}.page-heading h1{font-size:22px}.page-date{padding:7px 9px;font-size:9px}.page-date strong{font-size:10px}.welcome-banner{align-items:flex-start;flex-direction:column;padding:19px}.welcome-actions{flex-wrap:wrap}.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.c{padding:13px}.metric-card{min-height:92px}.c b{font-size:18px}.g{gap:9px}dialog{padding:19px}}
+@media(max-width:390px){.dashboard-grid{grid-template-columns:1fr 1fr}.page-date{max-width:112px;white-space:normal}.page-heading p{max-width:180px}}
+@media print{body>*{display:none!important}body{background:#fff;color:#000}#print{display:block!important}}
+</style><style>
+body:not(.authenticated) .app-shell{display:none!important}
+#authScreen[hidden]{display:none!important}
+.auth-screen{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 50% 0%,#eae9ff 0%,transparent 48%),var(--bg)}
+.auth-card{position:relative;width:min(100%,440px);padding:32px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 22px 60px rgba(27,39,71,.11)}
+.auth-language{position:absolute;top:12px;right:12px}
+.auth-card:before{content:"";display:block;width:min(100%,320px);height:160px;margin:0 auto 20px;background:url('/vishwas-collection-logo.png') center/contain no-repeat}
+.auth-brand{display:none}
+.auth-kicker{margin-bottom:7px;color:var(--brand);font-size:10px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
+.auth-card h1{margin:0 0 8px;font-size:26px;letter-spacing:-.035em}.auth-card p{color:var(--muted)}
+.auth-card #authIntro{margin:0 0 21px;font-size:12px;line-height:1.6}
+.auth-card label{display:grid;gap:6px;margin:12px 0;font-weight:600}
+.auth-card input{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;font:inherit}
+.auth-card button{padding:10px 14px;margin:5px 5px 5px 0;border:0;border-radius:8px;background:var(--brand);color:white;font:inherit;cursor:pointer}
+.auth-card button.secondary{background:#eef0f6;color:var(--ink)}
+.auth-card button:disabled{opacity:.55;cursor:not-allowed}
+.auth-card hr{height:1px;margin:21px 0;border:0;background:var(--line)}
+.auth-card h3{margin:0 0 12px;font-size:15px}
+.auth-card #authForm>p{margin:8px 0 13px;font-size:11px;line-height:1.55}
+.auth-notice{margin-top:17px;padding:12px 13px;border:1px solid #eee6c9;border-radius:10px;background:#fffaf0;color:#68531d;font-size:11px;line-height:1.55}
+.auth-notice strong{display:block;margin-bottom:3px;color:#55410f}
+#authStatus{white-space:pre-wrap;color:#a12b31}
+.auth-card input[type="checkbox"]{width:auto}
+.cloud-team{margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+@media(max-width:480px){.auth-screen{padding:16px}.auth-card{padding:24px 20px;border-radius:16px}.auth-card h1{font-size:23px}}
+</style><style>
+.auth-card:before{height:auto;aspect-ratio:1.95/1}
+@media(max-width:700px){
+  .brand{justify-content:space-between;gap:8px}
+  .brand-mark{flex:0 0 clamp(112px,40vw,154px);width:clamp(112px,40vw,154px);height:auto;aspect-ratio:3.4375/1;border:0;border-radius:7px;background:#fff url('/vishwas-collection-gift-logo.svg') center/contain no-repeat;box-shadow:none}
+  .brand-copy{display:none}
+}
+</style><style>
+.receipt{max-width:660px;margin:0 auto;padding:28px 32px;border:1px solid #e2e9e3;background:#fff;color:#1d2b24;font:12px/1.45 Arial, sans-serif}
+.receipt-header{text-align:center;padding-bottom:14px;border-bottom:1px solid #dce5de}
+.receipt-brand{color:#183d2b;font-size:18px;font-weight:800;letter-spacing:.04em}
+.receipt-tagline{margin-top:2px;color:#627467;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.receipt-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 11px;padding:10px 12px;border-left:4px solid #285a3d;background:#f1f5f1;color:#204331}
+.receipt-title strong{font-size:14px;letter-spacing:.04em}
+.receipt-title span{font-size:11px;font-weight:700}
+.receipt-status{padding:3px 7px;border:1px solid #cdd9cf;border-radius:20px;color:#31543c;font-size:9px;letter-spacing:.08em}
+.receipt-status.is-cancelled{border-color:#e7b8b8;color:#a12b31}
+.receipt-meta{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;margin:13px 0 18px}
+.receipt-meta div{display:grid;gap:2px;min-width:0}
+.receipt-meta span{color:#738078;font-size:9px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.receipt-meta strong{overflow-wrap:anywhere;color:#26372d;font-size:11px}
+.receipt table{width:100%;margin:0;border-collapse:collapse;box-shadow:none}
+.receipt th{padding:8px;background:#eef3ef;color:#294637;font-size:9px;letter-spacing:.04em}
+.receipt td{padding:8px;border-top:1px solid #e4ebe5;color:#34443a;font-size:10px}
+.receipt-item-table th:not(:first-child),.receipt-item-table td:not(:first-child),.receipt-summary td:last-child,.receipt-payments th:last-child,.receipt-payments td:last-child,.receipt-tax td:not(:first-child){text-align:right;white-space:nowrap}
+.receipt-item-table td:first-child{min-width:125px}
+.receipt-item-table small{display:block;margin-top:2px;color:#77847b;font-size:9px}
+.receipt-tax{margin-top:10px!important}
+.receipt-tax th,.receipt-tax td{padding:6px 8px;font-size:9px}
+.receipt-summary{width:min(330px,100%)!important;margin:12px 0 8px auto!important}
+.receipt-summary td{padding:5px 3px;border:0;font-size:10px}
+.receipt-summary .receipt-grand td{border-top:2px solid #254a35;color:#193c2a;font-size:14px;font-weight:800}
+.receipt-summary .receipt-balance td{font-weight:700}
+.receipt-payment-mode{padding:9px 0;border-top:1px solid #dfe7e0;border-bottom:1px solid #dfe7e0;color:#3c4c41}
+.receipt-payment-mode strong{color:#243b2d}
+.receipt-payments{margin-top:8px!important}
+.receipt-payments th,.receipt-payments td{padding:6px 8px;font-size:9px}
+.receipt-bottom{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:24px;padding-top:15px;border-top:1px dashed #cbd7cd}
+.receipt-thanks{flex:1;color:#294637;font-size:12px;font-weight:700}
+.receipt-thanks small{display:block;margin-top:4px;color:#718076;font-size:9px;font-weight:400}
+.receipt-sign{display:flex;flex:0 0 135px;flex-direction:column;align-items:center;color:#34483a;text-align:center}
+.receipt-signature{display:inline-block;margin:2px 0;color:#254f35;font:italic 24px/1.1 "Segoe Script","Brush Script MT",cursive;transform:rotate(-7deg)}
+.receipt-sign small{padding-top:4px;border-top:1px solid #9eaaa0;font-size:8px}
+.receipt-footer-address{margin-top:16px;padding-top:9px;border-top:1px solid #dce5de;color:#3b4b40;text-align:center;font-size:9px;font-weight:700;letter-spacing:.04em}
+.receipt-footer-address span{color:#718076;font-weight:600}
+@media(max-width:520px){.receipt{padding:18px 14px}.receipt-meta{gap:8px 12px}.receipt-bottom{gap:8px}.receipt-sign{flex-basis:104px}.receipt-signature{font-size:20px}.receipt-thanks{font-size:10px}.receipt-item-table th,.receipt-item-table td{padding:6px 4px;font-size:9px}.receipt-item-table td:first-child{min-width:90px}}
+@media print{@page{size:A4;margin:14mm}#print{display:block!important;width:100%;margin:0;padding:0}.receipt{max-width:660px;margin:0 auto;padding:0;border:0;box-shadow:none}.receipt-header,.receipt-meta,.receipt-title,.receipt-summary,.receipt-bottom,.receipt-footer-address{break-inside:avoid}.receipt th,.receipt td{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head><body>
+<main id="authScreen" class="auth-screen"><section class="auth-card"><button class="auth-language lang-toggle" type="button" aria-label="Switch language" onclick="toggleLanguage()">हिंदी</button><div class="auth-brand"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M4 14h24v14H4z" fill="#fff9ed"/><path d="M3 9h26v6H3z" fill="#f3d28a"/><path d="M14 9h4v19h-4z" fill="#5146e5"/><path d="M16 9C7 7 6 3 9 2c4-1 7 2 7 7Zm0 0c9-2 10-6 7-7-4-1-7 2-7 7Z" fill="#f3d28a"/></svg></span><span><span class="auth-brand-name">Vishwas Collection</span><span class="auth-brand-caption">GIFT GALLERY · CELEBRATIONS</span></span></div><div id="authKicker" class="auth-kicker">STAFF & OWNER ACCESS</div><h1 id="authTitle">Sign in to your shop</h1><p id="authIntro">Your shop data is available only after you sign in.</p><div id="authForm"></div><p id="authStatus" role="status" aria-live="polite"></p></section></main>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+<div class="brand">
+<span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M4 14h24v14H4z" fill="#fff9ed"/><path d="M3 9h26v6H3z" fill="#f3d28a"/><path d="M14 9h4v19h-4z" fill="#5146e5"/><path d="M16 9C7 7 6 3 9 2c4-1 7 2 7 7Zm0 0c9-2 10-6 7-7-4-1-7 2-7 7Z" fill="#f3d28a"/></svg></span>
+<span class="brand-copy"><strong id="brandName">VISHWAS COLLECTION</strong><small>GIFT SHOP · GIFTS & CELEBRATIONS</small></span>
+<button class="mobile-lang lang-toggle" type="button" aria-label="Switch language" onclick="toggleLanguage()">हिंदी</button>
+<button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="nav" aria-expanded="false" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+</div>
+<div class="nav-caption">MAIN MENU</div><nav id="nav"></nav>
+<div class="sidebar-footer"><span class="live-dot"></span>Secure local workspace<small>Data saved on this device</small></div>
+</aside>
+<section class="main-area">
+<header class="topbar"><div class="topbar-left"><div class="crumb">GIFT SHOP <span aria-hidden="true">/</span> <span id="topTitle">OVERVIEW</span></div><span class="shop-name" id="shop"></span></div><div class="topbar-actions"><div class="today-pill" id="todayLabel"></div><button class="desktop-lang lang-toggle" type="button" aria-label="Switch language" onclick="toggleLanguage()">हिंदी</button></div></header>
+<main id="m"></main>
+</section>
+</div>
+<dialog id="d"></dialog><dialog id="scannerDialog" class="scanner-dialog" aria-labelledby="scannerTitle"><h3 id="scannerTitle">Scan product barcode</h3><p id="scannerStatus" role="status">Point the camera at a product barcode.</p><video id="scannerVideo" autoplay muted playsinline></video><button type="button" onclick="$('scannerDialog').close()">Close scanner</button></dialog><div id="print"></div>
+<script>
+const KEY='vishwas_shop_v1',SHOP_BRAND='VISHWAS COLLECTION',SHOP_ADDRESS='RAMDEV COMPLEX, MAIN MARKET, RANIWARA';
+document.title=`${SHOP_BRAND} | Gift Shop`;
+let db={set:{name:SHOP_BRAND,owner:'Basant Dewasi',phone:'',addr:SHOP_ADDRESS,gstin:'',pin:''},products:[],customers:[],invoices:[],payments:[],purchases:[],expenses:[],seq:0};
+let tab='Home',cart=[],q='',from,to,editBillId='',hi=false;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const r2=n=>Math.round((+n+Number.EPSILON)*100)/100;
+const money=n=>'₹'+r2(n).toLocaleString('en-IN');
+const day=(d=new Date())=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const sum=(a,f)=>r2(a.reduce((s,x)=>s+f(x),0));
+function load(){try{const s=localStorage.getItem(KEY);if(s)db=JSON.parse(s)}catch(e){alert('Saved data could not be read. Do not add entries; restore a backup.')}}
+function save(){try{localStorage.setItem(window.ShopCloud?.localKey||KEY,JSON.stringify(db));window.ShopCloud?.scheduleSync(db);return true}catch(e){alert('NOT SAVED: browser storage is full or blocked.');return false}}
+const live=()=>db.invoices.filter(i=>!i.cancel);
+const cust=id=>db.customers.find(c=>c.id===id);
+const due=id=>r2(sum(live().filter(i=>i.cust===id),i=>i.total)-sum(db.payments.filter(p=>p.cust===id),p=>p.amt));
+const PAGE_META={Home:['Overview','Your store performance and daily activity at a glance.'],Bill:['Billing desk','Create a fast, accurate bill for your customer.'],Products:['Inventory','Manage your products, pricing and available stock.'],Customers:['Customer directory','Keep customer details, balances and statements organized.'],Purchases:['Supplier purchases','Track stock purchases, supplier dues and payments.'],Expenses:['Operating expenses','Record and review your day-to-day business expenses.'],Reports:['Business intelligence','Review sales, profit, cash flow and inventory performance.'],Settings:['Workspace settings','Update your shop profile and protect your business data.']};
+const NAV_ICONS={Home:'⌂',Bill:'＋',Products:'▦',Customers:'♙',Purchases:'⇩',Expenses:'₹',Reports:'▤',Settings:'⚙'};
+const HI_TEXT={
+  'GIFT SHOP':'उपहार की दुकान','Dashboard':'डैशबोर्ड','DASHBOARD':'डैशबोर्ड','Bill':'बिल','BILL':'बिल','Products':'उत्पाद सूची','PRODUCTS':'उत्पाद सूची','Customers':'ग्राहक सूची','CUSTOMERS':'ग्राहक सूची','Purchases':'खरीदारी','PURCHASES':'खरीदारी','Expenses':'खर्चे','EXPENSES':'खर्चे','Reports':'रिपोर्ट','REPORTS':'रिपोर्ट','Settings':'सेटिंग्स','SETTINGS':'सेटिंग्स',
+  'MAIN MENU':'मुख्य मेनू','Secure local workspace':'सुरक्षित स्थानीय कार्यक्षेत्र','Data saved on this device':'डेटा इस डिवाइस पर सहेजा गया','Overview':'अवलोकन','Billing desk':'बिलिंग डेस्क','Inventory':'इन्वेंटरी','Customer directory':'ग्राहक विवरण','Supplier purchases':'आपूर्तिकर्ता की खरीद','Operating expenses':'परिचालन खर्च','Business intelligence':'व्यापार रिपोर्ट','Workspace settings':'कार्यस्थान सेटिंग्स','WORKSPACE':'कार्यस्थान','TODAY':'आज की तारीख',
+  'Your store performance and daily activity at a glance.':'अपने स्टोर और दैनिक गतिविधियों का सार देखें।','Create a fast, accurate bill for your customer.':'ग्राहक के लिए जल्दी और सही बिल बनाएँ।','Manage your products, pricing and available stock.':'अपने उत्पाद, कीमतें और उपलब्ध स्टॉक प्रबंधित करें।','Keep customer details, balances and statements organized.':'ग्राहक विवरण, बकाया और खाते व्यवस्थित रखें।','Track stock purchases, supplier dues and payments.':'स्टॉक की खरीद, आपूर्तिकर्ता का बकाया और भुगतान देखें।','Record and review your day-to-day business expenses.':'रोज़मर्रा के व्यावसायिक खर्च दर्ज करें और देखें।','Review sales, profit, cash flow and inventory performance.':'बिक्री, लाभ, नकदी प्रवाह और इन्वेंटरी देखें।','Update your shop profile and protect your business data.':'दुकान की जानकारी अपडेट करें और व्यावसायिक डेटा सुरक्षित रखें।','Overview / WORKSPACE':'अवलोकन / कार्यस्थान','Billing desk / WORKSPACE':'बिलिंग डेस्क / कार्यस्थान','Inventory / WORKSPACE':'इन्वेंटरी / कार्यस्थान','Customer directory / WORKSPACE':'ग्राहक सूची / कार्यस्थान','Supplier purchases / WORKSPACE':'आपूर्तिकर्ता की खरीद / कार्यस्थान','Operating expenses / WORKSPACE':'परिचालन खर्च / कार्यस्थान','Business intelligence / WORKSPACE':'व्यापार रिपोर्ट / कार्यस्थान','Workspace settings / WORKSPACE':'कार्यस्थान सेटिंग्स / कार्यस्थान',
+  'YOUR BUSINESS, AT A GLANCE':'आपका कारोबार एक नज़र में','Welcome to your workspace':'आपके कार्यस्थान में आपका स्वागत है',"Everything you need to run today's business, all in one place.":'आज का कारोबार चलाने के लिए सभी ज़रूरी जानकारी यहाँ है।','＋ Create a bill':'＋ बिल बनाएँ','＋ Add product':'＋ उत्पाद जोड़ें',"Today's sales":'आज की बिक्री','Cash received':'प्राप्त नकद','Online payments':'ऑनलाइन भुगतान','Customers owe':'ग्राहकों से लेना है',"Today's expenses":'आज के खर्च','Month sales':'महीने की बिक्री','Month profit':'महीने का लाभ','Units in stock':'स्टॉक में इकाइयाँ','Low stock':'कम स्टॉक','Recent bills':'हाल के बिल','Open':'खोलें',
+  'Product barcode':'उत्पाद का बारकोड',
+  'Add products and stock before creating a bill':'बिल बनाने से पहले उत्पाद और स्टॉक जोड़ें।','No products are currently available in stock. Add a product and enter its quantity, then return here to create a bill.':'अभी कोई उत्पाद स्टॉक में उपलब्ध नहीं है। उत्पाद जोड़ें और उसकी मात्रा भरें, फिर बिल बनाने के लिए यहाँ लौटें।','Open Products':'उत्पाद खोलें','Search by barcode, then press Enter to add the product.':'उत्पाद जोड़ने के लिए बारकोड स्कैन करें या लिखकर Enter दबाएँ।','Scan or enter barcode, then press Enter':'बारकोड स्कैन करें या लिखें, फिर Enter दबाएँ','Scan barcode':'बारकोड स्कैन करें','No product found for this barcode. Check the code or add it in Products.':'इस बारकोड का कोई उत्पाद नहीं मिला। कोड जाँचें या उत्पाद सूची में जोड़ें।','Scan product barcode':'उत्पाद का बारकोड स्कैन करें','Point the camera at a product barcode.':'कैमरे को उत्पाद के बारकोड की ओर रखें।','Starting camera...':'कैमरा शुरू हो रहा है...','Camera barcode scanning is not supported in this browser. You can connect a handheld scanner and scan into the barcode field.':'इस ब्राउज़र में कैमरे से बारकोड स्कैन करना उपलब्ध नहीं है। आप हैंडहेल्ड स्कैनर जोड़कर बारकोड फ़ील्ड में स्कैन कर सकते हैं।','Camera access is not available. Connect a handheld scanner or enter the barcode.':'कैमरे की सुविधा उपलब्ध नहीं है। हैंडहेल्ड स्कैनर जोड़ें या बारकोड लिखें।','Camera permission was denied. Allow camera access in your browser settings, then try again.':'कैमरे की अनुमति नहीं मिली। ब्राउज़र सेटिंग में कैमरे की अनुमति दें और फिर प्रयास करें।','No camera was found. Connect a camera or use a handheld barcode scanner.':'कोई कैमरा नहीं मिला। कैमरा जोड़ें या हैंडहेल्ड बारकोड स्कैनर इस्तेमाल करें।','Camera scan could not start: ':'कैमरा स्कैन शुरू नहीं हो सका: ','Barcode scan failed: ':'बारकोड स्कैन नहीं हो सका: ','Close scanner':'स्कैनर बंद करें','Enter item name':'उत्पाद का नाम लिखें','Enter HSN code':'HSN कोड लिखें','Enter quantity':'मात्रा लिखें','Enter rate':'दर लिखें','Enter discount':'छूट लिखें','Enter gst percent':'GST प्रतिशत लिखें','Customer name':'ग्राहक का नाम','Enter customer name':'ग्राहक का नाम लिखें','Mobile':'मोबाइल नंबर','Enter 10-digit mobile number':'10 अंकों का मोबाइल नंबर लिखें','Bill discount':'बिल पर छूट','Select bill date':'बिल की तारीख चुनें','Bill type':'बिल का प्रकार','Cash paid ₹':'नकद भुगतान ₹','UPI paid ₹':'UPI भुगतान ₹','Card paid ₹':'कार्ड भुगतान ₹','Bank paid ₹':'बैंक भुगतान ₹','Enter cash paid':'नकद भुगतान लिखें','Enter UPI paid':'UPI भुगतान लिखें','Enter card paid':'कार्ड भुगतान लिखें','Enter bank paid':'बैंक भुगतान लिखें','Add a product with available stock to calculate the bill total.':'बिल का कुल जोड़ देखने के लिए उपलब्ध स्टॉक वाला उत्पाद जोड़ें।','Add an item before saving the bill.':'बिल सहेजने से पहले कोई उत्पाद जोड़ें।','Saved bills':'सहेजे गए बिल',      'Item':'वस्तु','HSN':'HSN','Qty':'संख्या','Rate':'दर','Disc ₹':'छूट ₹','GST %':'GST %','Bill':'बिल','Date':'तारीख','Customer':'ग्राहक','Total':'कुल','Status':'स्थिति','Bills':'बिलों','Saved':'सहेजा गया','Cancelled':'रद्द','Cash':'नकद','UPI':'UPI','Card':'कार्ड','Bank':'बैंक','Rent':'किराया','Electricity':'बिजली','Transport':'यातायात','Salary':'वेतन','Misc':'विविध',
+  'Edit':'बदलें','Delete':'हटाएँ','Add product':'उत्पाद जोड़ें','Name':'नाम','Enter name':'नाम लिखें','Category':'श्रेणी','Enter category':'श्रेणी लिखें','Barcode':'बारकोड','Enter barcode':'बारकोड लिखें','Purchase price':'खरीद मूल्य','Enter purchase price':'खरीद मूल्य लिखें','Selling price (incl. GST)':'बिक्री मूल्य (GST सहित)','Enter selling price':'बिक्री मूल्य लिखें','Stock':'स्टॉक','Enter stock quantity':'स्टॉक की मात्रा लिखें','Low-stock alert at':'कम स्टॉक की सीमा','Enter low-stock limit':'कम स्टॉक की सीमा लिखें','Add customer':'ग्राहक जोड़ें','Due (− is advance)':'बकाया (− अग्रिम)','Receive':'भुगतान लें','Statement':'खाता विवरण','Remind':'याद दिलाएँ','Add purchase':'खरीद जोड़ें','Purchase':'खरीद','Supplier':'आपूर्तिकर्ता','Enter supplier name and mobile':'आपूर्तिकर्ता का नाम और मोबाइल लिखें','Quantity':'मात्रा','Purchase rate':'खरीद दर','Enter purchase rate':'खरीद दर लिखें','Paid now':'अभी भुगतान','Enter amount paid':'भुगतान राशि लिखें','Due':'बकाया','Pay':'भुगतान करें','Add expense':'खर्च जोड़ें','Expense':'खर्च','Note':'टिप्पणी','Enter a note':'टिप्पणी लिखें','Amount':'राशि','Enter amount':'राशि लिखें','Mode':'माध्यम','Today':'आज','7 days':'7 दिन','30 days':'30 दिन','Excel (CSV)':'Excel (CSV)','PDF':'PDF','Profit and loss':'लाभ और हानि','Sales':'बिक्री','GST':'GST','Cost of goods':'माल की लागत','Profit':'लाभ','Payment modes':'भुगतान के तरीके','Received':'प्राप्त','Cash book':'रोकड़ बही','Detail':'विवरण','In / out':'जमा / खर्च','Best sellers':'सबसे ज़्यादा बिकने वाले','Product':'उत्पाद','Value':'मूल्य','Customer outstanding':'ग्राहक बकाया',
+  'Edit shop details':'दुकान का विवरण बदलें','Download backup':'बैकअप डाउनलोड करें','Restore backup':'बैकअप बहाल करें','Shop team':'दुकान की टीम','Create staff invite':'कर्मचारी आमंत्रण बनाएँ','Email or phone':'ईमेल या फोन','Enter staff email or phone':'कर्मचारी का ईमेल या फोन लिखें','Invite staff by their signed-in email address or verified phone number (+country code).':'कर्मचारी को उनके लॉगिन ईमेल या सत्यापित फोन नंबर (+देश कोड) से आमंत्रित करें।','Select date':'तारीख चुनें','Select start date':'शुरुआती तारीख चुनें','Select end date':'अंतिम तारीख चुनें','Search products by name or details':'उत्पाद का नाम या विवरण खोजें','Search customers by name or details':'ग्राहक का नाम या विवरण खोजें','Search purchases by name or details':'खरीद का नाम या विवरण खोजें','Search expenses by name or details':'खर्च का नाम या विवरण खोजें','Search, then Enter':'खोजें, फिर Enter दबाएँ',
+  'Save':'सहेजें','Close':'बंद करें','Stop editing':'संपादन रोकें','Update bill':'बिल अपडेट करें','Save bill':'बिल सहेजें','Edit bill':'बिल बदलें','Print / Save PDF':'प्रिंट / PDF सहेजें','WhatsApp':'WhatsApp','Cancel bill':'बिल रद्द करें','No records yet':'अभी कोई रिकॉर्ड नहीं',
+  'Enter email':'ईमेल लिखें','Enter password':'पासवर्ड लिखें','Enter your email':'अपना ईमेल लिखें','Enter your password':'अपना पासवर्ड लिखें','Enter phone number, e.g. +919876543210':'फोन नंबर लिखें, जैसे +919876543210','At least 6 characters':'कम से कम 6 अक्षर','Re-enter your password':'पासवर्ड दोबारा लिखें','Enter 6-digit code':'6 अंकों का कोड लिखें','Enter invitation code':'आमंत्रण कोड लिखें','Enter shop name':'दुकान का नाम लिखें','Enter owner name':'मालिक का नाम लिखें','STAFF & OWNER ACCESS':'कर्मचारी और मालिक लॉगिन','Sign in to your shop':'अपनी दुकान में लॉगिन करें','Your shop data is available only after you sign in.':'दुकान का डेटा लॉगिन के बाद उपलब्ध होगा।','Sign in to access your shop across devices. New owners can create a shop; staff need an owner invitation.':'किसी भी डिवाइस से दुकान खोलने के लिए लॉगिन करें। नए मालिक दुकान बना सकते हैं; कर्मचारियों को मालिक का आमंत्रण चाहिए।','Sign in':'लॉगिन करें','Create account':'खाता बनाएँ','Reset password':'पासवर्ड रीसेट करें','Sign in with SMS code':'SMS कोड से लॉगिन करें','Use your number with country code (for example, +91…). A new phone number creates an account after verification.':'देश कोड सहित फोन नंबर लिखें (जैसे +91…)। नए नंबर से पुष्टि के बाद खाता बनेगा।','Send SMS code':'SMS कोड भेजें','Verify code':'कोड की पुष्टि करें','Create your account':'अपना खाता बनाएँ','NEW ACCOUNT':'नया खाता','ACCOUNT READY':'खाता तैयार है','Set up your shop':'अपनी दुकान सेट करें','Join an existing shop':'मौजूदा दुकान से जुड़ें','Owner invitation code':'मालिक का आमंत्रण कोड','Join shop':'दुकान से जुड़ें','Create a new shop':'नई दुकान बनाएँ','Shop name':'दुकान का नाम','Owner name':'मालिक का नाम',"Import this device's existing local billing data into this new shop":'इस डिवाइस का मौजूदा बिलिंग डेटा नई दुकान में जोड़ें','Your signed-in account is ready. Create a shop as its owner or join a shop with an invitation code.':'आपका खाता तैयार है। मालिक के रूप में दुकान बनाएँ या आमंत्रण कोड से किसी दुकान से जुड़ें।','Back to sign in':'लॉगिन पर वापस जाएँ','Sign out':'लॉगआउट','Thank you for making us part of your special moments!':'आपके खास पलों का हिस्सा बनाने के लिए धन्यवाद!','Gifts, surprises and smiles - all wrapped with love.':'उपहार, सरप्राइज़ और मुस्कानें—प्यार से सजे हुए।','Address:':'पता:','Subtotal':'उप-योग','Bill discount':'बिल पर छूट','Grand total':'कुल योग','Paid / refunded':'भुगतान / वापसी','Balance due':'बकाया राशि','Payment mode:':'भुगतान का माध्यम:','No payment recorded':'कोई भुगतान दर्ज नहीं','Payment date':'भुगतान की तारीख','Reference':'संदर्भ','Original':'मूल','ORIGINAL':'मूल','SALE RECEIPT':'बिक्री रसीद','TAX INVOICE':'कर चालान','CANCELLED':'रद्द','STAFF & OWNER ACCESS':'कर्मचारी और मालिक लॉगिन','Cloud sync ready · owner':'क्लाउड सिंक तैयार · मालिक','Cloud sync ready · staff':'क्लाउड सिंक तैयार · कर्मचारी','Cloud sign-in is not configured, so shop data and sync are unavailable.':'क्लाउड लॉगिन सेट नहीं है, इसलिए दुकान का डेटा और सिंक उपलब्ध नहीं हैं।','Firebase is not configured. Login is currently unavailable.':'Firebase सेट नहीं है। लॉगिन अभी उपलब्ध नहीं है।','Email':'ईमेल','Password':'पासवर्ड','Phone number':'फोन नंबर','Switch language':'भाषा बदलें','GIFT GALLERY · CELEBRATIONS':'उपहार गैलरी · समारोह','GIFT SHOP · GIFTS & CELEBRATIONS':'उपहार की दुकान · उपहार और उत्सव','Non-GST':'बिना GST','Pay supplier':'आपूर्तिकर्ता को भुगतान','Shop settings':'दुकान की सेटिंग्स','Receive payment / advance':'भुगतान / अग्रिम लें','Supplier name and mobile':'आपूर्तिकर्ता का नाम और मोबाइल','Lock PIN (blank = none)':'लॉक PIN (खाली छोड़ें तो लागू नहीं)','Please wait…':'कृपया प्रतीक्षा करें…','Enter a valid email address.':'सही ईमेल पता लिखें।','No account found. Create an account first.':'यह खाता नहीं मिला। पहले खाता बनाएँ।','That email already has an account. Sign in instead or reset your password.':'इस ईमेल से खाता पहले से बना है। लॉगिन करें या पासवर्ड रीसेट करें।','Could not reach Firebase. Check your internet connection and try again.':'Firebase से संपर्क नहीं हो पाया। इंटरनेट जाँचकर फिर कोशिश करें।','Something went wrong. Please try again.':'कुछ गड़बड़ हुई। कृपया फिर कोशिश करें।','Passwords do not match. Enter the same password in both fields.':'पासवर्ड मेल नहीं खाते। दोनों फ़ील्ड में एक ही पासवर्ड लिखें।','Password reset email sent. Check your inbox.':'पासवर्ड रीसेट ईमेल भेज दिया गया है। अपना इनबॉक्स देखें।'
+};
+const EN_TEXT={};Object.entries(HI_TEXT).forEach(([english,hindi])=>{if(!Object.prototype.hasOwnProperty.call(EN_TEXT,hindi)||!/[a-z]/.test(EN_TEXT[hindi]))EN_TEXT[hindi]=english});
+function languageText(text){const key=text.trim(),dictionary=hi?HI_TEXT:EN_TEXT;return dictionary[key]?text.replace(key,dictionary[key]):text}
+function applyLanguage(root=document.body){document.documentElement.lang=hi?'hi':'en';const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);while(walker.nextNode()){const node=walker.currentNode,parent=node.parentElement,cell=parent?.closest('td');if(!parent||parent.closest('script,style,svg,code')||(cell&&!parent.closest('button')&&!cell.hasAttribute('colspan')))continue;node.nodeValue=languageText(node.nodeValue)}root.querySelectorAll('[placeholder],[aria-label],[title]').forEach(element=>['placeholder','aria-label','title'].forEach(attribute=>{const value=element.getAttribute(attribute);if(value)element.setAttribute(attribute,languageText(value))}))}
+window.applyLanguage=applyLanguage;
+window.translateUIText=languageText;
+function toggleLanguage(){hi=!hi;document.querySelectorAll('.lang-toggle').forEach(button=>button.textContent=hi?'English':'हिंदी');draw();applyLanguage(document.body)}
+function toggleMenu(){const sidebar=$('sidebar'),button=document.querySelector('.menu-toggle');const open=button.getAttribute('aria-expanded')!=='true';sidebar.classList.toggle('menu-open',open);button.setAttribute('aria-expanded',String(open));button.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu')}
+function go(t){tab=t;q='';$('sidebar').classList.remove('menu-open');const menu=document.querySelector('.menu-toggle');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation menu');draw()}
+const table=(h,rows)=>`<div class="t"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${rows.map(r=>`<tr>${r.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="${h.length}">No records yet</td></tr>`}</table></div>`;
+const btn=(t,f,p)=>`<button class="${p?'p':''}" onclick="${f}">${t}</button>`;
+const card=(t,v)=>`<div class="c metric-card"><span class="metric-label">${t}</span><b>${v}</b></div>`;
+/* one form for every entry: [key,label,value,type or options] */
+function fieldPlaceholder(key,label,type){const placeholders={code:'Enter barcode',hsn:'Enter HSN code',buy:'Enter purchase price',sell:'Enter selling price',stock:'Enter stock quantity',low:'Enter low-stock limit',amt:'Enter amount',ref:'Enter reference number',sup:'Enter supplier name and mobile',qty:'Enter quantity',rate:'Enter purchase rate',paid:'Enter amount paid',mobile:'Enter 10-digit mobile number',pin:'Enter PIN'};return placeholders[key]||(type==='date'?'Select ':'Enter ')+label.toLowerCase().replace(/\s*\(.*\)$/,'')}
+function form(title,fields,done){const d=$('d');d.innerHTML=`<h3>${title}</h3><div class="g">${fields.map(([k,l,v,t])=>{const input=`<input id="f_${k}" type="${t||'text'}" step="any" placeholder="${esc(fieldPlaceholder(k,l,t))}" value="${esc(v)}">`;const control=Array.isArray(t)?`<select id="f_${k}">${t.map(o=>`<option value="${esc(o)}" ${o===v?'selected':''}>${esc(o)}</option>`).join('')}</select>`:k==='code'?`<div class="barcode-input-row">${input}<button type="button" class="p" onclick="scanBarcode('f_${k}')">Scan barcode</button></div>`:input;return`<label>${l}${control}</label>`}).join('')}</div><button class="p" id="ok">Save</button> <button onclick="$('d').close()">Close</button>`;d.showModal();applyLanguage(d);
+$('ok').onclick=()=>{const o={};for(const [k,l,,t] of fields){let v=$('f_'+k).value.trim();if(t==='number'){v=+v||0;if(v<0)return alert(l+' cannot be negative')}o[k]=v}if(done(o)!==false){save();d.close();draw()}}}
+const MODES=['Cash','UPI','Card','Bank'];
+let barcodeControls=null,barcodeActive=false;
+function stopBarcodeScanner(){barcodeActive=false;if(barcodeControls){barcodeControls.stop();barcodeControls=null}const video=$('scannerVideo');if(video)video.srcObject=null}
+function scannerError(prefix,error){const message=error&&error.message?error.message:'';return(hi?(HI_TEXT[prefix]||prefix):prefix)+message}
+async function scanBarcode(targetId='q'){
+  const dialog=$('scannerDialog'),status=$('scannerStatus');
+  if(dialog.open)return;
+  dialog.showModal();
+  if(!window.startBarcodeCameraScan){status.textContent=languageText('Camera barcode scanning is not supported in this browser. You can connect a handheld scanner and scan into the barcode field.');return}
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){status.textContent=languageText('Camera access is not available. Connect a handheld scanner or enter the barcode.');return}
+  status.textContent=languageText('Starting camera...');
+  barcodeActive=true;
+  try{
+    const controls=await window.startBarcodeCameraScan($('scannerVideo'),barcode=>{
+      if(!barcodeActive)return;
+      stopBarcodeScanner();dialog.close();
+      const input=$(targetId);if(input){input.value=barcode;if(targetId==='q')find(barcode);else input.focus()}
+    });
+    if(barcodeActive){barcodeControls=controls;status.textContent=languageText('Point the camera at a product barcode.')}else controls.stop();
+  }catch(error){
+    stopBarcodeScanner();
+    if(error&&error.name==='NotAllowedError')status.textContent=languageText('Camera permission was denied. Allow camera access in your browser settings, then try again.');
+    else if(error&&error.name==='NotFoundError')status.textContent=languageText('No camera was found. Connect a camera or use a handheld barcode scanner.');
+    else status.textContent=scannerError('Camera scan could not start: ',error);
+  }
+}
+$('scannerDialog').addEventListener('close',stopBarcodeScanner);
+document.addEventListener('focusin',event=>{const input=event.target;if(input instanceof HTMLInputElement&&input.type==='number'&&input.value==='0'){input.dataset.restoreZero='true';input.value=''}});
+document.addEventListener('focusout',event=>{const input=event.target;if(input instanceof HTMLInputElement&&input.dataset.restoreZero==='true'){if(input.value==='')input.value='0';delete input.dataset.restoreZero}});
+function product(id){const p=db.products.find(x=>x.id===id)||{};form('Product',[['name','Name',p.name||''],['cat','Category',p.cat||''],['code','Barcode',p.code||''],['buy','Purchase price',p.buy||0,'number'],['sell','Selling price (incl. GST)',p.sell||0,'number'],['gst','GST %',String(p.gst??0),['0','3','5','18','40']],['stock','Stock',p.stock||0,'number'],['low','Low-stock alert at',p.low??5,'number']],o=>{if(!o.name)return alert('Enter a name'),false;if(o.code&&db.products.some(x=>x.code===o.code&&x.id!==id))return alert('Barcode already used'),false;o.gst=+o.gst;id?Object.assign(p,o):db.products.push({id:uid(),...o})})}
+function del(id){if(confirm('Delete this product? Old bills stay unchanged.')){db.products=db.products.filter(p=>p.id!==id);cart=cart.filter(c=>c.id!==id);save();draw()}}
+function add(id){const p=db.products.find(x=>x.id===id),c=cart.find(x=>x.id===id),oldQty=editBillId?sum(db.invoices.find(i=>i.id===editBillId)?.lines.filter(item=>item.id===id)||[],item=>item.qty):0;if((c?c.qty:0)+1>p.stock+oldQty)return alert('Not enough stock');c?c.qty++:cart.push({id,name:p.name,hsn:p.hsn,qty:1,price:p.sell,disc:0,gst:p.gst,buy:p.buy});q='';keep();draw()}
+let B={};const BF=['cn','cm','bd','gst','date','Cash','UPI','Card','Bank'];
+function keep(){BF.forEach(k=>{const e=$(k);if(e)B[k]=e.value})}
+/* discounts are in rupees; prices include GST */
+function calc(items,billDisc,gstOn){const lines=items.map(c=>({...c,net:r2(c.qty*c.price-c.disc)}));const sub=sum(lines,l=>l.net);let left=billDisc;
+lines.forEach((l,i)=>{const share=i===lines.length-1?left:r2(sub?billDisc*l.net/sub:0);left=r2(left-share);l.amt=r2(l.net-share);l.tax=gstOn?r2(l.amt*l.gst/(100+l.gst)):0});
+return{lines,total:r2(sub-billDisc),tax:sum(lines,l=>l.tax)}}
+function totals(){
+  keep();
+  const total=$('tot');
+  if(!total)return;
+  if(!cart.length){total.textContent='Add a product with available stock to calculate the bill total.';return}
+  const billDiscount=+B.bd||0,paymentAmounts=MODES.map(m=>+B[m]||0),t=calc(cart,billDiscount,B.gst==='GST'),paid=sum(MODES,m=>+B[m]||0),balance=r2(t.total-paid),issues=[];
+  const existing=editBillId?db.invoices.find(i=>i.id===editBillId):null;
+  if(cart.some(item=>!String(item.name||'').trim()||![Number(item.qty),Number(item.price),Number(item.disc),Number(item.gst??0)].every(Number.isFinite)||Number(item.qty)<=0||Number(item.price)<0||Number(item.disc)<0||Number(item.gst??0)<0||Number(item.disc)>Number(item.qty)*Number(item.price)))issues.push('Check item name, quantity, rate, discount and GST.');
+  if(cart.some(item=>{const product=db.products.find(p=>p.id===item.id);if(!product)return true;const oldQty=existing?sum(existing.lines.filter(line=>line.id===item.id),line=>line.qty):0;return product.stock+oldQty<item.qty}))issues.push('Selected quantity exceeds available stock.');
+  if(billDiscount<0||t.total<0)issues.push('Bill discount cannot be more than the item total.');
+  if(paymentAmounts.some(amount=>!Number.isFinite(amount)||amount<0))issues.push('Payment amounts cannot be negative.');
+  if(paid>t.total)issues.push('Paid amount exceeds the bill total.');
+  if(paid<t.total&&!/^\d{10}$/.test((B.cm||'').trim()))issues.push('Enter a valid 10-digit mobile number for a credit sale.');
+  if(B.gst==='GST'&&!db.set.gstin)issues.push('Add your GSTIN in Settings before making a GST bill.');
+  if(!/^\d{4}-\d{2}-\d{2}$/.test((B.date||'').trim()))issues.push('Enter a valid bill date.');
+  total.innerHTML=`Total <b>${money(t.total)}</b>Paid ${money(paid)}, ${balance>=0?'credit '+money(balance):'overpaid by '+money(-balance)}${issues.length?`<p role="status" style="color:#a12b31">${issues.map(esc).join('<br>')}</p>`:''}`;
+  const saveButton=$('saveBillButton');if(saveButton)saveButton.disabled=issues.length>0;
+}
+function setc(i,k,v){if(k==='name'||k==='hsn')cart[i][k]=v.trim();else{const n=Number(v);cart[i][k]=Number.isFinite(n)?Math.max(0,n):0}keep();totals()}
+function saveBill(){keep();if(!cart.length)return alert('Add a product');const bd=+B.bd||0,gstOn=B.gst==='GST';
+const existing=editBillId?db.invoices.find(i=>i.id===editBillId):null;
+if(editBillId&&!existing)return alert('This bill could not be found. Cancel editing and try again.');
+if(existing?.cancel)return alert('Cancelled bills cannot be edited.');
+const billDate=(B.date||'').trim(),customerName=(B.cn||'').trim();
+if(!/^\d{4}-\d{2}-\d{2}$/.test(billDate)||Number.isNaN(new Date(billDate+'T00:00:00').getTime()))return alert('Enter a valid bill date');
+for(const item of cart){const p=db.products.find(x=>x.id===item.id),qty=Number(item.qty),price=Number(item.price),disc=Number(item.disc),gst=Number(item.gst??0);if(!p)return alert('Product not found: '+item.name);if(!String(item.name||'').trim())return alert('Enter an item name');if(![qty,price,disc,gst].every(Number.isFinite)||qty<=0||price<0||disc<0||gst<0||(!existing&&qty>p.stock))return alert('Check item details and stock: '+item.name+' (stock '+p.stock+')');if(disc>qty*price)return alert('Discount is more than amount: '+item.name)}
+const t=calc(cart,bd,gstOn),pays=MODES.map(m=>[m,r2(+B[m]||0)]).filter(x=>x[1]),paid=sum(pays,x=>x[1]),mob=(B.cm||'').trim();
+if(bd<0||t.total<0||pays.some(x=>x[1]<0))return alert('Check discount and payment amounts');
+if(paid>t.total)return alert('Payment is more than the bill total');
+if(mob&&!/^\d{10}$/.test(mob))return alert('Mobile number must be 10 digits');
+if(paid<t.total&&!mob)return alert('Credit sale needs customer mobile number');
+if(gstOn&&!db.set.gstin)return alert('Add your GSTIN in Settings first');
+let c=mob?db.customers.find(x=>x.mobile===mob):null;
+const previousData=JSON.stringify(db);
+let savedId;
+if(existing){
+  const stockChanges=new Map();
+  existing.lines.forEach(item=>stockChanges.set(item.id,(stockChanges.get(item.id)||0)+item.qty));
+  cart.forEach(item=>stockChanges.set(item.id,(stockChanges.get(item.id)||0)-item.qty));
+  for(const [productId,change] of stockChanges){
+    const product=db.products.find(item=>item.id===productId);
+    if(!product){if(change<0)return alert('A product in this bill no longer exists. Restore it before editing this bill.');continue}
+    if(product.stock+change<0)return alert('Not enough stock to update '+product.name+'. Available after returning the old bill quantity: '+(product.stock+change+cart.filter(item=>item.id===productId).reduce((n,item)=>n+item.qty,0)));
+  }
+  for(const [productId,change] of stockChanges){const product=db.products.find(item=>item.id===productId);if(product)product.stock+=change}
+  if(mob&&!c){c={id:uid(),mobile:mob,name:customerName||mob};db.customers.push(c)}
+  Object.assign(existing,{cust:c?.id||'',name:customerName||c?.name||'Cash customer',date:billDate,gstOn,bd,...t});
+  const oldPayments=db.payments.filter(p=>p.inv===existing.id&&p.amt>0);
+  const remaining=[...oldPayments];
+  for(const [mode,amount] of MODES.map(mode=>[mode,r2(+B[mode]||0)])){
+    const payment=remaining.find(item=>item.mode===mode);
+    if(payment){payment.amt=amount;payment.cust=existing.cust;payment.date=billDate}
+    else if(amount>0)db.payments.push({id:uid(),date:existing.date,cust:existing.cust,inv:existing.id,mode,amt:amount,ref:''});
+  }
+  oldPayments.forEach(payment=>{if(!pays.some(([mode])=>mode===payment.mode))db.payments.splice(db.payments.indexOf(payment),1)});
+  savedId=existing.id;
+}else{
+  if(mob&&!c){c={id:uid(),mobile:mob,name:customerName||mob};db.customers.push(c)}
+  const inv={id:uid(),no:'VC-'+String(++db.seq).padStart(5,'0'),date:billDate,cust:c?.id||'',name:customerName||c?.name||'Cash customer',gstOn,bd,...t};
+  db.invoices.push(inv);cart.forEach(item=>db.products.find(p=>p.id===item.id).stock-=item.qty);
+  pays.forEach(([mode,amt])=>db.payments.push({id:uid(),date:billDate,cust:inv.cust,inv:inv.id,mode,amt,ref:''}));
+  savedId=inv.id;
+}
+if(!save()){db=JSON.parse(previousData);draw();return}
+cart=[];B={};editBillId='';draw();view(savedId)}
+function editBill(id){
+  const invoice=db.invoices.find(item=>item.id===id);
+  if(!invoice||invoice.cancel)return alert('This bill cannot be edited.');
+  editBillId=id;
+  cart=invoice.lines.map(item=>({...item}));
+  const customer=cust(invoice.cust);
+  B={cn:invoice.name||customer?.name||'',cm:customer?.mobile||'',bd:String(invoice.bd||0),gst:invoice.gstOn?'GST':'Non-GST',date:invoice.date||day(),Cash:'0',UPI:'0',Card:'0',Bank:'0'};
+  db.payments.filter(payment=>payment.inv===id&&payment.amt>0).forEach(payment=>{if(MODES.includes(payment.mode))B[payment.mode]=String((+B[payment.mode]||0)+payment.amt)});
+  $('d').close();tab='Bill';q='';draw();
+}
+function cancelBillEdit(){editBillId='';cart=[];B={};draw()}
+function billStorageDetails(){
+  const shopId=window.ShopCloud?.shopId;
+  const localKey=window.ShopCloud?.localKey||KEY;
+  const cloudPath=shopId?`shops/${shopId}/records/invoices/items/{billId}`:'Sign in and create or join a shop to enable cloud sync.';
+  return`<div class="auth-notice"><strong>Where your bills are saved</strong>A device copy is saved in this browser first (<code>localStorage: ${esc(localKey)}</code>). Signed-in shop bills sync to Firebase Firestore at <code>${esc(cloudPath)}</code>; related payments are in <code>shops/${esc(shopId||'{shopId}')}/records/payments/items</code>. Keep a backup from Settings too.</div>`;
+}
+function bill(i){
+  const s=db.set,c=cust(i.cust),payments=db.payments.filter(p=>p.inv===i.id),paid=sum(payments,p=>p.amt);
+  const subtotal=sum(i.lines,l=>l.qty*l.price),itemDiscount=sum(i.lines,l=>l.disc||0),tax=sum(i.lines,l=>l.tax||0);
+  const paymentModes=[...new Set(payments.filter(p=>p.amt!==0).map(p=>p.mode).filter(Boolean))];
+  const showPaymentDetails=payments.length>1||payments.some(p=>p.ref);
+  const rows=i.lines.map(l=>`<tr><td><strong>${esc(l.name)}</strong><small>HSN ${esc(l.hsn||'—')} · ${i.gstOn?`GST ${Number(l.gst)||0}%`:'Non-GST'}</small></td><td>${l.qty}</td><td>${money(l.price)}</td><td>${money(l.disc||0)}</td><td>${money(l.net??l.amt??(l.qty*l.price))}</td></tr>`).join('');
+  const taxRows=i.gstOn?[...new Set(i.lines.map(l=>Number(l.gst)||0))].map(rate=>{const lines=i.lines.filter(l=>(Number(l.gst)||0)===rate),amount=sum(lines,l=>l.tax||0),half=r2(amount/2);return`<tr><td>${rate}%</td><td>${money(r2(sum(lines,l=>(l.amt||0)-(l.tax||0))))}</td><td>${money(half)}</td><td>${money(r2(amount-half))}</td></tr>`}).join(''):'';
+  const address=s.addr||SHOP_ADDRESS;
+  return`<article class="receipt">
+    <header class="receipt-header"><div class="receipt-brand">${esc(s.name||'VISHWAS COLLECTION')}</div><div class="receipt-tagline">Gifts · Surprises · Celebrations</div></header>
+    <div class="receipt-title"><strong>${i.gstOn?'TAX INVOICE':'SALE RECEIPT'}</strong><span>${esc(i.no)}</span><span class="receipt-status ${i.cancel?'is-cancelled':''}">${i.cancel?'CANCELLED':'ORIGINAL'}</span></div>
+    <div class="receipt-meta"><div><span>Date</span><strong>${esc(i.date||'—')}</strong></div><div><span>Customer</span><strong>${esc(i.name||'Walk-in customer')}</strong></div><div><span>Mobile</span><strong>${esc(c?.mobile||'—')}</strong></div>${i.gstOn?`<div><span>GSTIN</span><strong>${esc(s.gstin||'—')}</strong></div>`:''}${s.phone?`<div><span>Shop phone</span><strong>${esc(s.phone)}</strong></div>`:''}</div>
+    <table class="receipt-item-table"><thead><tr><th>Item</th><th>Qty</th><th>Rate</th><th>Discount</th><th>Amount</th></tr></thead><tbody>${rows}</tbody></table>
+    ${i.gstOn?`<table class="receipt-tax"><thead><tr><th>GST %</th><th>Taxable</th><th>CGST</th><th>SGST</th></tr></thead><tbody>${taxRows}</tbody></table>`:''}
+    <table class="receipt-summary"><tbody><tr><td>Subtotal</td><td>${money(subtotal)}</td></tr>${itemDiscount?`<tr><td>Item discount</td><td>− ${money(itemDiscount)}</td></tr>`:''}${i.bd?`<tr><td>Bill discount</td><td>− ${money(i.bd)}</td></tr>`:''}${i.gstOn?`<tr><td>GST included</td><td>${money(i.tax??tax)}</td></tr>`:''}<tr class="receipt-grand"><td>Grand total</td><td>${money(i.total)}</td></tr><tr><td>Paid / refunded</td><td>${money(paid)}</td></tr><tr class="receipt-balance"><td>Balance due</td><td>${money(i.cancel?0:i.total-paid)}</td></tr></tbody></table>
+    <div class="receipt-payment-mode"><strong>Payment mode:</strong> ${paymentModes.length?paymentModes.map(esc).join(' · '):'No payment recorded'}</div>
+    ${showPaymentDetails?`<table class="receipt-payments"><thead><tr><th>Payment date</th><th>Mode</th><th>Reference</th><th>Amount</th></tr></thead><tbody>${payments.map(p=>`<tr><td>${esc(p.date||'—')}</td><td>${esc(p.mode||'—')}</td><td>${esc(p.ref||'—')}</td><td>${money(p.amt)}</td></tr>`).join('')}</tbody></table>`:''}
+    <div class="receipt-bottom"><div class="receipt-thanks">Thank you for making us part of your special moments!<small>Gifts, surprises and smiles - all wrapped with love.</small></div><div class="receipt-sign" aria-label="Signature section"></div></div>
+    <div class="receipt-footer-address"><span>Address:</span> ${esc(address)}</div>
+  </article>`;
+}
+function view(id){const i=db.invoices.find(x=>x.id===id);if(!i)return alert('Bill not found');const actions=i.cancel?'':`<button class="p" type="button" onclick="editBill('${id}')">Edit bill</button>`;$('d').innerHTML=bill(i)+actions+btn('Print / Save PDF',`prn('${id}')`,1)+btn('WhatsApp',`wa('${id}')`)+(i.cancel?'':btn('Cancel bill',`cancelBill('${id}')`))+btn('Close',"$('d').close()");$('d').showModal();applyLanguage($('d'))}
+function prn(id){$('print').innerHTML=bill(db.invoices.find(x=>x.id===id));applyLanguage($('print'));$('d').close();print()}
+const send=(mob,text)=>open('https://wa.me/'+(mob?'91'+mob:'')+'?text='+encodeURIComponent(text));
+function wa(id){const i=db.invoices.find(x=>x.id===id),c=cust(i.cust);send(c&&c.mobile,`${db.set.name}\nBill ${i.no}, ${i.date}\n${i.lines.map(l=>l.name+' x'+l.qty+' = '+l.net).join('\n')}\nTotal ${money(i.total)}${c?'\nBalance due '+money(due(c.id)):''}`)}
+function cancelBill(id){const i=db.invoices.find(x=>x.id===id);if(i.cancel||!confirm('Cancel bill? Stock returns and money paid on this bill is recorded as refunded today.'))return;i.cancel=day();i.lines.forEach(l=>{const p=db.products.find(x=>x.id===l.id);if(p)p.stock+=l.qty});db.payments.filter(p=>p.inv===id&&p.amt>0).forEach(p=>db.payments.push({...p,id:uid(),date:day(),amt:-p.amt,ref:'Refund '+i.no}));save();$('d').close();draw()}
+function receive(id){form('Receive payment / advance',[['amt','Amount',Math.max(0,due(id)),'number'],['mode','Mode','Cash',MODES],['ref','Reference no.',''],['date','Date',day(),'date']],o=>{if(!o.amt||!o.date)return alert('Enter amount and date'),false;db.payments.push({id:uid(),cust:id,inv:'',...o})})}
+function statement(id){const c=cust(id);let bal=0;const rows=[...live().filter(i=>i.cust===id).map(i=>[i.date,i.no,i.total,0]),...db.payments.filter(p=>p.cust===id&&(p.amt>0||!p.inv||true)).map(p=>[p.date,p.mode+' '+esc(p.ref),0,p.amt])];
+/* cancelled bills are excluded, so hide their receipts and refunds together */
+const dead=db.payments.filter(p=>p.cust===id&&db.invoices.some(i=>i.id===p.inv&&i.cancel));const net=sum(dead,p=>p.amt);
+rows.sort((a,b)=>a[0].localeCompare(b[0])||b[2]-a[2]);$('print').innerHTML=`<h2>${esc(db.set.name)}</h2><h3>Statement: ${esc(c.name)} ${c.mobile}</h3>`+table(['Date','Detail','Bill','Paid','Balance'],rows.map(r=>{bal=r2(bal+r[2]-r[3]);return[...r,bal]}))+`<p>Balance due: ${money(due(id))}${net?' (includes cancelled bill adjustments)':''}</p>`;$('d').innerHTML=$('print').innerHTML+btn('Print / Save PDF',"$('d').close();print()",1)+btn('Close',"$('d').close()");$('d').showModal();applyLanguage($('d'))}
+function remind(id){const c=cust(id);send(c.mobile,`Hello ${c.name}, you have an outstanding balance of ${money(due(id))} at ${db.set.name}. Please contact us to arrange payment. Thank you.`)}
+function purchase(){if(!db.products.length)return alert('Add the product first');const names=db.products.map((p,i)=>(i+1)+'. '+p.name);form('Purchase',[['item','Product',names[0],names],['sup','Supplier name and mobile',''],['qty','Quantity',1,'number'],['rate','Purchase rate',0,'number'],['paid','Paid now',0,'number'],['mode','Mode','Cash',MODES],['date','Date',day(),'date']],o=>{const p=db.products[parseInt(o.item)-1],total=r2(o.qty*o.rate);if(!o.qty||!o.sup||!o.date||o.paid>total)return alert('Enter supplier, quantity, date; paid cannot exceed total'),false;p.stock+=o.qty;p.buy=o.rate;db.purchases.push({id:uid(),...o,item:p.name,total})})}
+function paySup(id){const p=db.purchases.find(x=>x.id===id);form('Pay supplier',[['amt','Amount',r2(p.total-p.paid),'number'],['mode','Mode','Cash',MODES],['date','Date',day(),'date']],o=>{if(!o.amt||o.amt>r2(p.total-p.paid))return alert('Check amount'),false;(p.more=p.more||[]).push(o)})}
+const paidSup=p=>r2(p.paid+sum(p.more||[],x=>x.amt));
+function expense(){form('Expense',[['cat','Category','Misc',['Rent','Electricity','Transport','Salary','Misc']],['note','Note',''],['amt','Amount',0,'number'],['mode','Mode','Cash',MODES],['date','Date',day(),'date']],o=>{if(!o.amt||!o.date)return alert('Enter amount and date'),false;db.expenses.push({id:uid(),...o})})}
+function stats(a,b){const In=x=>x.date>=a&&x.date<=b,inv=live().filter(In),ex=db.expenses.filter(In),pay=db.payments.filter(In),sales=sum(inv,i=>i.total),exp=sum(ex,e=>e.amt),cogs=sum(inv,i=>sum(i.lines,l=>l.buy*l.qty)),tax=sum(inv,i=>i.tax);return{inv,ex,pay,sales,exp,tax,cogs,profit:r2(sales-tax-cogs-exp)}}
+function cashbook(a,b){const rows=[...db.payments.filter(p=>p.mode==='Cash').map(p=>[p.date,'Customer',p.amt]),...db.expenses.filter(e=>e.mode==='Cash').map(e=>[e.date,'Expense '+e.cat,-e.amt]),...db.purchases.flatMap(p=>[p,...(p.more||[]).map(m=>({...m,sup:p.sup,paid:m.amt}))]).filter(p=>p.mode==='Cash'&&p.paid).map(p=>[p.date,'Supplier '+esc(p.sup),-p.paid])];return rows.filter(r=>r[0]>=a&&r[0]<=b).sort((x,y)=>x[0].localeCompare(y[0]))}
+function csv(){const out=[];document.querySelectorAll('#m table').forEach(t=>{[...t.rows].forEach(r=>out.push([...r.cells].map(c=>{let v=c.textContent;if(/^[=+@]|^-\D/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'}).join(',')));out.push('')});file('report.csv','\ufeff'+out.join('\n'),'text/csv')}
+function file(n,data,type){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=n;a.click()}
+function backup(){file('vishwas-backup-'+day()+'.json',JSON.stringify(db),'application/json');try{localStorage.setItem(KEY+'b',day())}catch(e){}}
+async function restore(f){try{const d=JSON.parse(await f.text());if(!d.set||!['products','customers','invoices','payments','purchases','expenses'].every(k=>Array.isArray(d[k])))throw 0;if(confirm('Replace ALL current data with this backup?')){db=d;save();draw()}}catch(e){alert('This is not a valid backup file')}}
+function settings(){form('Shop settings',[['name','Shop name',db.set.name],['owner','Owner',db.set.owner],['phone','Phone',db.set.phone],['addr','Address',db.set.addr],['gstin','GSTIN',db.set.gstin],['pin','Lock PIN (blank = none)',db.set.pin,'password']],o=>{Object.assign(db.set,o)})}
+const V={
+Home(){const t=stats(day(),day()),m=stats(day().slice(0,8)+'01',day()),low=db.products.filter(p=>p.stock<=p.low);return`<div class="welcome-banner"><div><span class="eyebrow">YOUR BUSINESS, AT A GLANCE</span><h2>Welcome to your workspace</h2><p>Everything you need to run today's business, all in one place.</p></div><div class="welcome-actions">${btn('＋ Create a bill',"go('Bill')",1)}${btn('＋ Add product','product()')}</div></div><div class="g dashboard-grid">${card("Today's sales",money(t.sales))+card('Cash received',money(sum(t.pay.filter(p=>p.mode==='Cash'),p=>p.amt)))+card('Online payments',money(sum(t.pay.filter(p=>p.mode!=='Cash'),p=>p.amt)))+card('Customers owe',money(sum(db.customers,c=>Math.max(0,due(c.id)))))+card("Today's expenses",money(t.exp))+card('Month sales',money(m.sales))+card('Month profit',money(m.profit))+card('Units in stock',sum(db.products,p=>p.stock))}</div><h3>Low stock</h3>${table(['Product','Stock'],low.map(p=>[esc(p.name),p.stock]))}<h3>Recent bills</h3>${table(['Bill','Customer','Total',''],db.invoices.slice(-8).reverse().map(i=>[i.no+(i.cancel?' ✕':''),esc(i.name),money(i.total),btn('Open',`view('${i.id}')`)]))}`},
+Bill(){
+  const activeEdit=editBillId?db.invoices.find(i=>i.id===editBillId):null;
+  const available=db.products.filter(p=>p.stock>0||activeEdit?.lines.some(item=>item.id===p.id));
+  const found=q?available.filter(p=>String(p.code||'').trim().toLowerCase()===q.trim().toLowerCase()).slice(0,8):[];
+  const saved=db.invoices.slice().reverse(),noStock=available.length===0;
+  const noMatch=q&&available.length&&!found.length?`<div class="auth-notice"><strong>No product found for this barcode. Check the code or add it in Products.</strong>${btn('＋ Add product','product()',1)} ${btn('Open Products',"go('Products')")}</div>`:'';
+  const itemRows=cart.map((c,i)=>[
+    `<input aria-label="Item name" type="text" placeholder="Enter item name" value="${esc(c.name)}" onchange="setc(${i},'name',this.value)">`,
+    `<input aria-label="HSN code" type="text" placeholder="Enter HSN code" value="${esc(c.hsn||'')}" onchange="setc(${i},'hsn',this.value)">`,
+    ...[['qty','Quantity',c.qty],['price','Rate',c.price],['disc','Discount',c.disc],['gst','GST percent',c.gst]].map(([k,label,value])=>`<input aria-label="${label}" type="number" min="0" step="any" placeholder="Enter ${label.toLowerCase()}" style="width:78px" value="${esc(value)}" onchange="setc(${i},'${k}',this.value)">`),
+    btn('✕',`keep();cart.splice(${i},1);draw()`),
+  ]);
+  const saveButton=`<button id="saveBillButton" class="p" type="button" onclick="saveBill()" ${cart.length?'':'disabled'}>${editBillId?'Update bill':'Save bill'}</button>`;
+  return`${editBillId?`<div class="auth-notice"><strong>Editing ${esc(activeEdit?.no||'bill')}</strong>Update customer, date, item details, tax or payments; then save the changes.${btn('Stop editing','cancelBillEdit()')}</div>`:''}${noStock&&!cart.length?`<div class="auth-notice"><strong>Add products and stock before creating a bill</strong>No products are currently available in stock. Add a product and enter its quantity, then return here to create a bill.<br>${btn('＋ Add product','product()',1)} ${btn('Open Products',"go('Products')")}</div>`:`<p>Search by barcode, then press Enter to add the product.</p>`}<div class="barcode-entry"><input id="q" aria-label="Product barcode" placeholder="Scan or enter barcode, then press Enter" value="${esc(q)}" onchange="find(this.value)" onkeydown="if(event.key==='Enter'){event.preventDefault();find(this.value)}"><button class="p" type="button" onclick="scanBarcode()">Scan barcode</button></div><div class="g">${found.map(p=>btn(esc(p.code)+' '+money(p.sell)+' (stock '+p.stock+')',`add('${p.id}')`)).join('')}</div>${noMatch}${!noStock||cart.length?table(['Item','HSN','Qty','Rate','Disc ₹','GST %',''],itemRows):''}${!noStock||cart.length?`<div class="g"><label>Customer name<input id="cn" value="${esc(B.cn||'')}" oninput="totals()"></label><label>Mobile<input id="cm" type="tel" inputmode="numeric" value="${esc(B.cm||'')}" oninput="totals()"></label><label>Bill discount ₹<input id="bd" type="number" min="0" step="any" value="${esc(B.bd||0)}" oninput="totals()"></label><label>Bill date<input id="date" type="date" value="${esc(B.date||day())}" onchange="totals()"></label><label>Bill type<select id="gst" onchange="totals()"><option>Non-GST</option><option ${B.gst==='GST'?'selected':''}>GST</option></select></label>${MODES.map(m=>`<label>${m} paid ₹<input id="${m}" type="number" min="0" step="any" value="${esc(B[m]||0)}" oninput="totals()"></label>`).join('')}</div><div class="c" id="tot"></div>${cart.length?saveButton:`<p>Add an item before saving the bill.</p>`}`:''}${billStorageDetails()}<h3>Saved bills</h3>${table(['Bill','Date','Customer','Total','Status',''],saved.map(i=>[i.no,i.date,esc(i.name),money(i.total),i.cancel?'Cancelled':'Saved',btn('Open',`view('${i.id}')`)+(i.cancel?'':btn('Edit',`editBill('${i.id}')`))]))}`
+},
+Products(){return btn('Add product','product()',1)+find2()+table(['Name','Category','Barcode','Buy','Sell','Stock',''],db.products.filter(p=>match(p.name,p.cat,p.code)).map(p=>[esc(p.name),esc(p.cat),esc(p.code),p.buy,p.sell,p.stock,btn('Edit',`product('${p.id}')`)+btn('Delete',`del('${p.id}')`)]))},
+Customers(){return btn('Add customer','newCust()',1)+find2()+table(['Name','Mobile','Due (− is advance)','Bills',''],db.customers.filter(c=>match(c.name,c.mobile)).map(c=>[esc(c.name),c.mobile,due(c.id),live().filter(i=>i.cust===c.id).map(i=>btn(i.no,`view('${i.id}')`)).join(''),btn('Receive',`receive('${c.id}')`)+btn('Statement',`statement('${c.id}')`)+(due(c.id)>0?btn('Remind',`remind('${c.id}')`):'')]))},
+Purchases(){return btn('Add purchase','purchase()',1)+find2()+table(['Date','Supplier','Item','Qty','Total','Due',''],db.purchases.filter(p=>match(p.sup,p.item,p.date)).map(p=>{const d=r2(p.total-paidSup(p));return[p.date,esc(p.sup),esc(p.item),p.qty,p.total,d,d>0?btn('Pay',`paySup('${p.id}')`):'']}))},
+Expenses(){return btn('Add expense','expense()',1)+find2()+table(['Date','Category','Note','Mode','Amount'],db.expenses.filter(e=>match(e.date,e.cat,e.note)).map(e=>[e.date,e.cat,esc(e.note),e.mode,e.amt]))},
+Reports(){const s=stats(from,to),best={};s.inv.forEach(i=>i.lines.forEach(l=>best[l.name]=(best[l.name]||0)+l.qty));const set=d=>{const x=new Date();x.setDate(x.getDate()-d);return`from='${day(x)}';to=day();draw()`};
+return btn('Today',set(0))+btn('7 days',set(6))+btn('30 days',set(29))+` <input type="date" value="${from}" onchange="from=this.value;draw()"> <input type="date" value="${to}" onchange="to=this.value;draw()"> `+btn('Excel (CSV)','csv()')+btn('PDF','$("print").innerHTML=$("m").innerHTML.replace(/<(button|input)[^>]*>([^<]*<\\/button>)?/g,"");print()')+`<h3>Profit and loss</h3>${table(['Sales','GST','Cost of goods','Expenses','Profit'],[[s.sales,s.tax,s.cogs,s.exp,s.profit]])}<h3>Sales</h3>${table(['Date','Bill','Customer','Total'],s.inv.map(i=>[i.date,i.no,esc(i.name),i.total]))}<h3>Payment modes</h3>${table(['Mode','Received'],MODES.map(m=>[m,sum(s.pay.filter(p=>p.mode===m),p=>p.amt)]))}<h3>Cash book</h3>${table(['Date','Detail','In / out'],cashbook(from,to))}<h3>Purchases</h3>${table(['Date','Supplier','Item','Total'],db.purchases.filter(p=>p.date>=from&&p.date<=to).map(p=>[p.date,esc(p.sup),esc(p.item),p.total]))}<h3>Expenses</h3>${table(['Date','Category','Amount'],s.ex.map(e=>[e.date,e.cat,e.amt]))}<h3>Best sellers</h3>${table(['Product','Qty'],Object.entries(best).sort((a,b)=>b[1]-a[1]).map(([n,v])=>[esc(n),v]))}<h3>Stock value at cost: ${money(sum(db.products,p=>p.stock*p.buy))}</h3>${table(['Product','Stock','Value'],db.products.map(p=>[esc(p.name),p.stock,r2(p.stock*p.buy)]))}<h3>Customer outstanding</h3>${table(['Customer','Mobile','Due'],db.customers.filter(c=>due(c.id)>0).map(c=>[esc(c.name),c.mobile,due(c.id)]))}`},
+Settings(){return btn('Edit shop details','settings()',1)+btn('Download backup','backup()')+`<label>Restore backup<input type="file" accept=".json" onchange="restore(this.files[0])"></label>${window.ShopCloud?.role==='owner'?`<section class="cloud-team"><h3>Shop team</h3><p>Invite staff by their signed-in email address or verified phone number (+country code).</p><label>Email or phone<input id="teamIdentity" autocomplete="email"></label><button onclick="window.ShopCloud.createInvite(document.getElementById('teamIdentity').value)">Create staff invite</button><p id="inviteResult" role="status"></p></section>`:''}`}};
+function newCust(){form('Customer',[['name','Name',''],['mobile','Mobile','','tel']],o=>{if(!o.name||!/^\d{10}$/.test(o.mobile)||db.customers.some(c=>c.mobile===o.mobile))return alert('Enter name and a new 10 digit mobile'),false;db.customers.push({id:uid(),...o})})}
+const match=(...a)=>a.join(' ').toLowerCase().includes(q.toLowerCase());
+const find2=()=>` <input placeholder="Search ${tab.toLowerCase()} by name or details" value="${esc(q)}" onchange="q=this.value;draw()">`;
+function find(v){keep();q=String(v||'').trim();const p=db.products.find(x=>x.code&&String(x.code).trim().toLowerCase()===q.toLowerCase());p?add(p.id):draw();const e=$('q');e&&e.focus&&e.focus()}
+function addInputPlaceholders(root){root.querySelectorAll('select option:not([value])').forEach(option=>option.value=option.textContent);const prompts={cn:'Enter customer name',cm:'Enter 10-digit mobile number',bd:'Enter bill discount',date:'Select bill date',Cash:'Enter cash paid',UPI:'Enter UPI paid',Card:'Enter card paid',Bank:'Enter bank paid',teamIdentity:'Enter staff email or phone'};let dateIndex=0;root.querySelectorAll('input:not([type="checkbox"]):not([type="file"])').forEach(input=>{if(input.placeholder)return;const label=input.getAttribute('aria-label')||input.labels?.[0]?.textContent.trim()||'';let placeholder=prompts[input.id];if(!placeholder&&input.type==='date')placeholder=`Select ${dateIndex++===0?'start':'end'} date`;if(!placeholder&&label)placeholder=`Enter ${label.toLowerCase()}`;if(!placeholder&&input.type==='number')placeholder='Enter amount';if(placeholder)input.placeholder=placeholder})}
+function draw(){const title=tab==='Home'?'Dashboard':tab,locale=hi?'hi-IN':'en-IN';$('shop').textContent=db.set.name;$('brandName').textContent=db.set.name;$('topTitle').textContent=title.toUpperCase();$('todayLabel').textContent=new Intl.DateTimeFormat(locale,{weekday:'short',day:'numeric',month:'short'}).format(new Date());$('nav').innerHTML=Object.keys(PAGE_META).map(k=>`<button class="${k===tab?'on':''}" ${k===tab?'aria-current="page"':''} onclick="go('${k}')"><span class="nav-icon" aria-hidden="true">${NAV_ICONS[k]}</span>${k==='Home'?'Dashboard':k}</button>`).join('');const meta=PAGE_META[tab];$('m').innerHTML=`<div class="page-heading"><div><span class="eyebrow">${meta[0]} / WORKSPACE</span><h1>${title}</h1><p>${meta[1]}</p></div><div class="page-date">TODAY<strong>${new Intl.DateTimeFormat(locale,{day:'numeric',month:'short',year:'numeric'}).format(new Date())}</strong></div></div><div class="page-body">${V[tab]()}</div>`;addInputPlaceholders($('m'));if(tab==='Bill')totals();applyLanguage(document.body)}
+window.activateShopWorkspace=function(data){const pinKey='vishwas_shop_v1_device_pin_'+window.ShopCloud.shopId;const pin=localStorage.getItem(pinKey)||'';if(pin&&prompt('Enter this device’s shop PIN')!==pin){alert('Incorrect PIN. Sign in again to retry.');window.ShopCloud.signOut();return}if(['Vishwas Collection Raniwara','My Shop'].includes(data.set.name))data.set.name=SHOP_BRAND;if(!data.set.addr||data.set.addr.trim().toLowerCase()==='raniwara')data.set.addr=SHOP_ADDRESS;data.set.pin=pin;db=data;from=to=day();draw();document.body.classList.add('authenticated');document.getElementById('authScreen').hidden=true;};
+window.readLocalShop=function(){load();return db};
+window.getEmptyShop=function(){return {set:{name:SHOP_BRAND,owner:'',phone:'',addr:SHOP_ADDRESS,gstin:'',pin:''},products:[],customers:[],invoices:[],payments:[],purchases:[],expenses:[],seq:0}};
+window.currentShopData=function(){return db};
+window.lockShopWorkspace=function(){db=window.getEmptyShop();cart=[];B={};q='';tab='Home';$('m').innerHTML='';$('nav').innerHTML='';$('d').innerHTML='';$('shop').textContent='';$('brandName').textContent='';$('topTitle').textContent='';$('print').innerHTML='';document.querySelectorAll('dialog').forEach(d=>d.close());document.body.classList.remove('authenticated');document.getElementById('authScreen').hidden=false;};
+from=to=day();
+</script><script type="module" src="/src/main.js"></script></body></html>
